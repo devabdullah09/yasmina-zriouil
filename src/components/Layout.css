@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime&family=Josefin+Sans:wght@100;200;300&display=swap');
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+}
+
+.sidebar {
+  width: 280px;
+  min-width: 280px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: fixed;
+  height: 100vh;
+  left: 0;
+  top: 0;
+  background-color: #ffffff;
+  z-index: 100;
+}
+
+.sidebar-top {
+  flex-shrink: 0;
+}
+
+.brand {
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand h1 {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 200;
+  letter-spacing: 6px;
+  color: #444;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.sidebar-bottom {
+  flex-shrink: 0;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-links a {
+  color: #333;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+  transition: opacity 0.2s ease;
+  line-height: 1.6;
+  display: block;
+  font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+}
+
+.nav-links a:hover {
+  opacity: 0.6;
+}
+
+.nav-links a.active {
+  opacity: 0.5;
+}
+
+.main-content {
+  margin-left: 280px;
+  flex: 1;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+    padding: 30px;
+  }
+
+  .brand h1 {
+    font-size: 14px;
+    letter-spacing: 4px;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+
+  .main-content {
+    margin-left: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    padding: 30px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+}

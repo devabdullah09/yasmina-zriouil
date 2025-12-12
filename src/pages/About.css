@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime&family=Josefin+Sans:wght@100;200;300&display=swap');
+
+.about {
+  padding: 40px 60px;
+  min-height: 100vh;
+}
+
+.about-content {
+  max-width: 650px;
+}
+
+.about-title {
+  font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.about-text {
+  margin-bottom: 35px;
+}
+
+.about-text p {
+  font-size: 11px;
+  line-height: 1.45;
+  color: #333;
+  margin-bottom: 12px;
+  font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+  letter-spacing: 0.3px;
+}
+
+.signature {
+  margin-top: 16px !important;
+  font-style: normal;
+}
+
+.tagline {
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.about-image {
+  width: 100%;
+  max-width: 650px;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 30px 20px;
+  }
+
+  .about-title {
+    font-size: 10px;
+  }
+
+  .about-text p {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about {
+    padding: 20px 15px;
+  }
+
+  .about-title {
+    font-size: 10px;
+  }
+
+  .about-text p {
+    font-size: 10px;
+  }
+}
