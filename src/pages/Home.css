@@ -2,8 +2,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 100vh;
+  min-height: calc(100vh - 80px);
   padding: 60px;
+  width: 100%;
 }
 
 .image-container {
@@ -31,19 +32,76 @@
   opacity: 1;
 }
 
+/* Tablet and smaller desktop */
+@media (max-width: 1024px) {
+  .home {
+    padding: 50px 40px;
+    min-height: calc(100vh - 80px);
+  }
+
+  .image-container {
+    max-width: 600px;
+    height: 500px;
+  }
+}
+
+/* Smaller tablets */
+@media (max-width: 900px) {
+  .home {
+    padding: 45px 35px;
+  }
+
+  .image-container {
+    max-width: 550px;
+    height: 450px;
+  }
+}
+
+/* Mobile devices */
 @media (max-width: 768px) {
   .home {
-    padding: 40px 20px;
+    padding: 30px 20px;
+    min-height: calc(100vh - 80px);
   }
 
   .image-container {
     height: 400px;
+    max-width: 100%;
   }
 }
 
+/* Small mobile devices */
 @media (max-width: 480px) {
+  .home {
+    padding: 20px 15px;
+    min-height: calc(100vh - 70px);
+  }
+
   .image-container {
     height: 300px;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 360px) {
+  .home {
+    padding: 15px 10px;
+  }
+
+  .image-container {
+    height: 250px;
+  }
+}
+
+/* Landscape orientation on mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+  .home {
+    padding: 20px;
+  }
+
+  .image-container {
+    height: calc(100vh - 120px);
+    max-height: 400px;
   }
 }
 

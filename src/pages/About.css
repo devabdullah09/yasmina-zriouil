@@ -2,11 +2,15 @@
 
 .about {
   padding: 40px 60px;
-  min-height: 100vh;
+  min-height: calc(100vh - 80px);
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .about-content {
   max-width: 650px;
+  width: 100%;
 }
 
 .about-title {
@@ -16,6 +20,7 @@
   letter-spacing: 0.5px;
   color: #333;
   margin-bottom: 20px;
+  word-wrap: break-word;
 }
 
 .about-text {
@@ -29,6 +34,8 @@
   margin-bottom: 12px;
   font-family: 'Courier Prime', 'Courier New', Courier, monospace;
   letter-spacing: 0.3px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 .signature {
@@ -50,32 +57,102 @@
   width: 100%;
   height: auto;
   display: block;
+  max-width: 100%;
 }
 
+/* Tablet and smaller desktop */
+@media (max-width: 1024px) {
+  .about {
+    padding: 35px 50px;
+    min-height: calc(100vh - 80px);
+  }
+
+  .about-content {
+    max-width: 600px;
+  }
+}
+
+/* Smaller tablets */
+@media (max-width: 900px) {
+  .about {
+    padding: 30px 40px;
+  }
+
+  .about-content {
+    max-width: 550px;
+  }
+}
+
+/* Mobile devices */
 @media (max-width: 768px) {
   .about {
     padding: 30px 20px;
+    min-height: calc(100vh - 80px);
+  }
+
+  .about-content {
+    max-width: 100%;
   }
 
   .about-title {
     font-size: 10px;
+    margin-bottom: 18px;
+  }
+
+  .about-text {
+    margin-bottom: 30px;
   }
 
   .about-text p {
     font-size: 10px;
+    margin-bottom: 10px;
   }
 }
 
+/* Small mobile devices */
 @media (max-width: 480px) {
   .about {
     padding: 20px 15px;
+    min-height: calc(100vh - 70px);
   }
 
   .about-title {
     font-size: 10px;
+    margin-bottom: 15px;
+    letter-spacing: 0.3px;
+  }
+
+  .about-text {
+    margin-bottom: 25px;
   }
 
   .about-text p {
     font-size: 10px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 360px) {
+  .about {
+    padding: 15px 12px;
+  }
+
+  .about-title {
+    font-size: 9px;
+    margin-bottom: 12px;
+  }
+
+  .about-text p {
+    font-size: 9px;
+    margin-bottom: 8px;
+  }
+}
+
+/* Landscape orientation on mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+  .about {
+    padding: 20px;
   }
 }
